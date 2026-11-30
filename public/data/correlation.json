@@ -1,153 +1,153 @@
 {
-  "asOf": "2026-11-24",
+  "asOf": "2026-11-25",
   "windows": {
     "d30": {
       "nikkei": {
         "nikkei": null,
-        "sp500": 0.456,
-        "usdjpy": 0.516,
-        "gold": 0.158,
-        "btc": 0.33,
-        "us10y": 0.495
+        "sp500": 0.448,
+        "usdjpy": 0.494,
+        "gold": 0.183,
+        "btc": 0.336,
+        "us10y": 0.506
       },
       "sp500": {
-        "nikkei": 0.456,
+        "nikkei": 0.448,
         "sp500": null,
-        "usdjpy": 0.365,
-        "gold": 0.102,
-        "btc": -0.046,
-        "us10y": 0.416
+        "usdjpy": 0.364,
+        "gold": 0.098,
+        "btc": -0.049,
+        "us10y": 0.411
       },
       "usdjpy": {
-        "nikkei": 0.516,
-        "sp500": 0.365,
+        "nikkei": 0.494,
+        "sp500": 0.364,
         "usdjpy": null,
-        "gold": -0.016,
-        "btc": 0.177,
-        "us10y": 0.593
+        "gold": -0.03,
+        "btc": 0.17,
+        "us10y": 0.579
       },
       "gold": {
-        "nikkei": 0.158,
-        "sp500": 0.102,
-        "usdjpy": -0.016,
+        "nikkei": 0.183,
+        "sp500": 0.098,
+        "usdjpy": -0.03,
         "gold": null,
-        "btc": 0.367,
-        "us10y": 0.042
+        "btc": 0.371,
+        "us10y": 0.059
       },
       "btc": {
-        "nikkei": 0.33,
-        "sp500": -0.046,
-        "usdjpy": 0.177,
-        "gold": 0.367,
+        "nikkei": 0.336,
+        "sp500": -0.049,
+        "usdjpy": 0.17,
+        "gold": 0.371,
         "btc": null,
-        "us10y": -0.11
+        "us10y": -0.111
       },
       "us10y": {
-        "nikkei": 0.495,
-        "sp500": 0.416,
-        "usdjpy": 0.593,
-        "gold": 0.042,
-        "btc": -0.11,
+        "nikkei": 0.506,
+        "sp500": 0.411,
+        "usdjpy": 0.579,
+        "gold": 0.059,
+        "btc": -0.111,
         "us10y": null
       }
     },
     "d90": {
       "nikkei": {
         "nikkei": null,
-        "sp500": 0.365,
-        "usdjpy": 0.123,
-        "gold": 0.265,
-        "btc": 0.298,
-        "us10y": 0.336
+        "sp500": 0.364,
+        "usdjpy": 0.126,
+        "gold": 0.273,
+        "btc": 0.305,
+        "us10y": 0.351
       },
       "sp500": {
-        "nikkei": 0.365,
+        "nikkei": 0.364,
         "sp500": null,
-        "usdjpy": -0.004,
-        "gold": 0.046,
-        "btc": 0.019,
-        "us10y": 0.118
+        "usdjpy": -0.003,
+        "gold": 0.047,
+        "btc": 0.02,
+        "us10y": 0.12
       },
       "usdjpy": {
-        "nikkei": 0.123,
-        "sp500": -0.004,
+        "nikkei": 0.126,
+        "sp500": -0.003,
         "usdjpy": null,
-        "gold": 0.039,
+        "gold": 0.041,
         "btc": 0.162,
-        "us10y": 0.214
+        "us10y": 0.207
       },
       "gold": {
-        "nikkei": 0.265,
-        "sp500": 0.046,
-        "usdjpy": 0.039,
+        "nikkei": 0.273,
+        "sp500": 0.047,
+        "usdjpy": 0.041,
         "gold": null,
-        "btc": 0.438,
-        "us10y": 0.125
+        "btc": 0.444,
+        "us10y": 0.142
       },
       "btc": {
-        "nikkei": 0.298,
-        "sp500": 0.019,
+        "nikkei": 0.305,
+        "sp500": 0.02,
         "usdjpy": 0.162,
-        "gold": 0.438,
+        "gold": 0.444,
         "btc": null,
-        "us10y": 0.235
+        "us10y": 0.245
       },
       "us10y": {
-        "nikkei": 0.336,
-        "sp500": 0.118,
-        "usdjpy": 0.214,
-        "gold": 0.125,
-        "btc": 0.235,
+        "nikkei": 0.351,
+        "sp500": 0.12,
+        "usdjpy": 0.207,
+        "gold": 0.142,
+        "btc": 0.245,
         "us10y": null
       }
     },
     "d365": {
       "nikkei": {
         "nikkei": null,
-        "sp500": 0.289,
-        "usdjpy": 0.078,
-        "gold": 0.294,
-        "btc": 0.361,
-        "us10y": 0.139
+        "sp500": 0.287,
+        "usdjpy": 0.068,
+        "gold": 0.304,
+        "btc": 0.363,
+        "us10y": 0.154
       },
       "sp500": {
-        "nikkei": 0.289,
+        "nikkei": 0.287,
         "sp500": null,
-        "usdjpy": -0.059,
-        "gold": 0.015,
+        "usdjpy": -0.064,
+        "gold": 0.018,
         "btc": 0.052,
-        "us10y": -0.122
+        "us10y": -0.116
       },
       "usdjpy": {
-        "nikkei": 0.078,
-        "sp500": -0.059,
+        "nikkei": 0.068,
+        "sp500": -0.064,
         "usdjpy": null,
-        "gold": -0.055,
-        "btc": -0.01,
-        "us10y": 0.174
+        "gold": -0.05,
+        "btc": -0.014,
+        "us10y": 0.186
       },
       "gold": {
-        "nikkei": 0.294,
-        "sp500": 0.015,
-        "usdjpy": -0.055,
+        "nikkei": 0.304,
+        "sp500": 0.018,
+        "usdjpy": -0.05,
         "gold": null,
-        "btc": 0.445,
-        "us10y": -0.024
+        "btc": 0.449,
+        "us10y": -0.025
       },
       "btc": {
-        "nikkei": 0.361,
+        "nikkei": 0.363,
         "sp500": 0.052,
-        "usdjpy": -0.01,
-        "gold": 0.445,
+        "usdjpy": -0.014,
+        "gold": 0.449,
         "btc": null,
-        "us10y": 0.113
+        "us10y": 0.12
       },
       "us10y": {
-        "nikkei": 0.139,
-        "sp500": -0.122,
-        "usdjpy": 0.174,
-        "gold": -0.024,
-        "btc": 0.113,
+        "nikkei": 0.154,
+        "sp500": -0.116,
+        "usdjpy": 0.186,
+        "gold": -0.025,
+        "btc": 0.12,
         "us10y": null
       }
     }

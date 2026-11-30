@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T17:37:19.667Z",
-  "today": "2026-11-27",
+  "generatedAt": "2026-11-30T02:54:47.012Z",
+  "today": "2026-11-30",
   "calendar": [
     {
       "date": "2026-12-01",
@@ -29,6 +29,13 @@
     }
   ],
   "headlines": [
+    {
+      "source": "日本銀行",
+      "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+      "date": "2026-11-30",
+      "tag": "発言"
+    },
     {
       "source": "米Census",
       "title": "Advance Retail Inventories",
@@ -63,13 +70,6 @@
       "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
       "date": "2026-11-25",
       "tag": "GDP"
-    },
-    {
-      "source": "米BEA",
-      "title": "Personal Income and Outlays, October 2026",
-      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "date": "2026-11-25",
-      "tag": "消費"
     }
   ],
   "failed": [],
