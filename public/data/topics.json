@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T20:57:56.381Z",
-  "today": "2026-12-07",
+  "generatedAt": "2026-12-08T07:14:38.056Z",
+  "today": "2026-12-08",
   "calendar": [
     {
       "date": "2026-12-10",
@@ -35,6 +35,20 @@
   ],
   "headlines": [
     {
+      "source": "日本銀行",
+      "title": "貸出・預金動向（11月）",
+      "url": "https://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
+      "date": "2026-12-07",
+      "tag": "統計"
+    },
+    {
+      "source": "内閣府",
+      "title": "2025年度（令和7年度）国民経済計算年次推計（支出側系列等）",
+      "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/gaiyou/gaiyou_top.html",
+      "date": "2026-12-07",
+      "tag": "GDP"
+    },
+    {
       "source": "米Census",
       "title": "Quarterly Financial Report - Retail",
       "url": "https://www.census.gov/econ/qfr/",
@@ -56,63 +70,49 @@
       "tag": "GDP"
     },
     {
-      "source": "内閣府",
-      "title": "消費動向調査（令和８年11月実施分）",
-      "url": "https://www.esri.cao.go.jp/jp/stat/shouhi/shouhi.html",
-      "date": "2026-12-02",
-      "tag": "消費"
-    },
-    {
       "source": "日本銀行",
       "title": "貸出約定平均金利（10月）",
       "url": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
       "date": "2026-12-01",
       "tag": "統計"
-    },
-    {
-      "source": "米Census",
-      "title": "Construction Spending",
-      "url": "https://www.census.gov/construction/c30/c30index.html",
-      "date": "2026-12-01",
-      "tag": "住宅"
     }
   ],
   "failed": [],
   "market": {
     "us": {
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-07",
       "indices": [
         {
           "id": "sp500",
           "name": "S&P 500",
           "note": "大型500社",
-          "value": 7405.98,
-          "changeDay": 0.06,
-          "changeWeek": 3.11
+          "value": 7222.54,
+          "changeDay": -1.02,
+          "changeWeek": -1.66
         },
         {
           "id": "ndx",
           "name": "ナスダック100",
           "note": "大型ハイテク",
-          "value": 27610.99,
-          "changeDay": 0.89,
-          "changeWeek": 6
+          "value": 26454.18,
+          "changeDay": -1.64,
+          "changeWeek": -2.26
         },
         {
           "id": "dow",
           "name": "ダウ工業株30種",
           "note": "旧来型の大型",
-          "value": 51156.87,
-          "changeDay": -0.2,
-          "changeWeek": 1.94
+          "value": 50420.61,
+          "changeDay": -0.67,
+          "changeWeek": -0.79
         },
         {
           "id": "comp",
           "name": "ナスダック総合",
           "note": "ハイテク全体",
-          "value": 24773.02,
-          "changeDay": 0.34,
-          "changeWeek": 5.03
+          "value": 23826.04,
+          "changeDay": -1.49,
+          "changeWeek": -2.67
         }
       ],
       "vix": {
@@ -122,7 +122,7 @@
         "avg60": 19.22
       },
       "lines": [
-        "ナスダック100が +0.89%、ダウ工業株30種が -0.20%。同じ米国株でも方向が分かれた一日です（大型ハイテクと旧来型の大型の違い）。",
+        "米国株は全体が下落しましたが、ダウ工業株30種の -0.67% に対しナスダック100は -1.64%。値動きの幅が 0.97 ポイント開いています。",
         "12/4時点のVIXは前日から +17.39% 動いて 21.67。株式市場が見込む先行きの振れ幅の見積もりが広がりました。"
       ]
     },
