@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T19:42:16.002Z",
-  "today": "2026-12-08",
+  "generatedAt": "2026-12-09T06:03:48.063Z",
+  "today": "2026-12-09",
   "calendar": [
     {
       "date": "2026-12-10",
@@ -31,9 +31,26 @@
       "date": "2026-12-17",
       "name": "米新規失業保険申請",
       "why": "毎週出る雇用の速報"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "米GDP",
+      "why": "景気の全体像"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "米PCE（個人消費・物価）",
+      "why": "FRBが最も重視する物価指標"
     }
   ],
   "headlines": [
+    {
+      "source": "日本銀行",
+      "title": "マネーストック（11月）",
+      "url": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
+      "date": "2026-12-08",
+      "tag": "統計"
+    },
     {
       "source": "米BEA",
       "title": "U.S. International Trade in Goods and Services, October 2026",
@@ -68,13 +85,6 @@
       "url": "https://www.census.gov/econ/qfr/",
       "date": "2026-12-07",
       "tag": "消費"
-    },
-    {
-      "source": "内閣府",
-      "title": "景気動向指数（令和8年10月分速報）",
-      "url": "https://www.esri.cao.go.jp/jp/stat/di/di.html",
-      "date": "2026-12-07",
-      "tag": "景況"
     }
   ],
   "failed": [],

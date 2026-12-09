@@ -5,8 +5,15 @@
   <link href="https://ruisma7715-lang.github.io/yokogushi/feed.xml" rel="self"/>
   <link href="https://ruisma7715-lang.github.io/yokogushi/"/>
   <id>https://ruisma7715-lang.github.io/yokogushi/</id>
-  <updated>2026-12-08T19:42:20.297Z</updated>
+  <updated>2026-12-09T06:03:50.500Z</updated>
   <icon>https://ruisma7715-lang.github.io/yokogushi/icon-192.png</icon>
+  <entry>
+    <title>2026年12月7日のマーケット</title>
+    <link href="https://ruisma7715-lang.github.io/yokogushi/daily/2026-12-07.html"/>
+    <id>https://ruisma7715-lang.github.io/yokogushi/daily/2026-12-07.html</id>
+    <updated>2026-12-07T09:00:00+09:00</updated>
+    <summary>2026年12月7日の値動きをまとめました。最も大きく動いたのはビットコインで−12.26%。この日は「リスクオフ」の一日でした。</summary>
+  </entry>
   <entry>
     <title>2026年12月4日のマーケット</title>
     <link href="https://ruisma7715-lang.github.io/yokogushi/daily/2026-12-04.html"/>
@@ -209,12 +216,5 @@
     <id>https://ruisma7715-lang.github.io/yokogushi/daily/2026-10-19.html</id>
     <updated>2026-10-19T09:00:00+09:00</updated>
     <summary>2026年10月19日の値動きをまとめました。最も大きく動いたのは米10年債利回りで+1.18%。この日は「方向感なし」の一日でした。</summary>
-  </entry>
-  <entry>
-    <title>2026年10月16日のマーケット</title>
-    <link href="https://ruisma7715-lang.github.io/yokogushi/daily/2026-10-16.html"/>
-    <id>https://ruisma7715-lang.github.io/yokogushi/daily/2026-10-16.html</id>
-    <updated>2026-10-16T09:00:00+09:00</updated>
-    <summary>2026年10月16日の値動きをまとめました。最も大きく動いたのは日経平均で+1.39%。この日は「方向感なし」の一日でした。</summary>
   </entry>
 </feed>
