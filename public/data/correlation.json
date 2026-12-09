@@ -1,103 +1,103 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "windows": {
     "d30": {
       "nikkei": {
         "nikkei": null,
-        "sp500": 0.592,
-        "usdjpy": 0.309,
-        "gold": 0.189,
-        "btc": 0.366,
-        "us10y": 0.513
+        "sp500": 0.591,
+        "usdjpy": 0.322,
+        "gold": 0.187,
+        "btc": 0.363,
+        "us10y": 0.511
       },
       "sp500": {
-        "nikkei": 0.592,
+        "nikkei": 0.591,
         "sp500": null,
-        "usdjpy": 0.322,
-        "gold": 0.069,
+        "usdjpy": 0.335,
+        "gold": 0.066,
         "btc": 0.14,
-        "us10y": 0.485
+        "us10y": 0.483
       },
       "usdjpy": {
-        "nikkei": 0.309,
-        "sp500": 0.322,
+        "nikkei": 0.322,
+        "sp500": 0.335,
         "usdjpy": null,
-        "gold": -0.08,
-        "btc": 0.153,
-        "us10y": 0.397
+        "gold": -0.082,
+        "btc": 0.177,
+        "us10y": 0.403
       },
       "gold": {
-        "nikkei": 0.189,
-        "sp500": 0.069,
-        "usdjpy": -0.08,
+        "nikkei": 0.187,
+        "sp500": 0.066,
+        "usdjpy": -0.082,
         "gold": null,
-        "btc": -0.04,
+        "btc": -0.048,
         "us10y": -0.065
       },
       "btc": {
-        "nikkei": 0.366,
+        "nikkei": 0.363,
         "sp500": 0.14,
-        "usdjpy": 0.153,
-        "gold": -0.04,
+        "usdjpy": 0.177,
+        "gold": -0.048,
         "btc": null,
-        "us10y": 0.06
+        "us10y": 0.055
       },
       "us10y": {
-        "nikkei": 0.513,
-        "sp500": 0.485,
-        "usdjpy": 0.397,
+        "nikkei": 0.511,
+        "sp500": 0.483,
+        "usdjpy": 0.403,
         "gold": -0.065,
-        "btc": 0.06,
+        "btc": 0.055,
         "us10y": null
       }
     },
     "d90": {
       "nikkei": {
         "nikkei": null,
-        "sp500": 0.372,
-        "usdjpy": 0.123,
-        "gold": 0.249,
-        "btc": 0.308,
-        "us10y": 0.414
+        "sp500": 0.368,
+        "usdjpy": 0.117,
+        "gold": 0.245,
+        "btc": 0.3,
+        "us10y": 0.396
       },
       "sp500": {
-        "nikkei": 0.372,
+        "nikkei": 0.368,
         "sp500": null,
-        "usdjpy": 0.004,
-        "gold": 0.01,
-        "btc": 0.105,
-        "us10y": 0.19
+        "usdjpy": 0.002,
+        "gold": 0.006,
+        "btc": 0.103,
+        "us10y": 0.182
       },
       "usdjpy": {
-        "nikkei": 0.123,
-        "sp500": 0.004,
+        "nikkei": 0.117,
+        "sp500": 0.002,
         "usdjpy": null,
-        "gold": 0.036,
-        "btc": 0.141,
-        "us10y": 0.197
+        "gold": 0.033,
+        "btc": 0.139,
+        "us10y": 0.191
       },
       "gold": {
-        "nikkei": 0.249,
-        "sp500": 0.01,
-        "usdjpy": 0.036,
+        "nikkei": 0.245,
+        "sp500": 0.006,
+        "usdjpy": 0.033,
         "gold": null,
-        "btc": 0.217,
-        "us10y": 0.07
+        "btc": 0.21,
+        "us10y": 0.065
       },
       "btc": {
-        "nikkei": 0.308,
-        "sp500": 0.105,
-        "usdjpy": 0.141,
-        "gold": 0.217,
+        "nikkei": 0.3,
+        "sp500": 0.103,
+        "usdjpy": 0.139,
+        "gold": 0.21,
         "btc": null,
-        "us10y": 0.253
+        "us10y": 0.241
       },
       "us10y": {
-        "nikkei": 0.414,
-        "sp500": 0.19,
-        "usdjpy": 0.197,
-        "gold": 0.07,
-        "btc": 0.253,
+        "nikkei": 0.396,
+        "sp500": 0.182,
+        "usdjpy": 0.191,
+        "gold": 0.065,
+        "btc": 0.241,
         "us10y": null
       }
     },
@@ -106,7 +106,7 @@
         "nikkei": null,
         "sp500": 0.306,
         "usdjpy": 0.071,
-        "gold": 0.301,
+        "gold": 0.3,
         "btc": 0.362,
         "us10y": 0.169
       },
@@ -115,30 +115,30 @@
         "sp500": null,
         "usdjpy": -0.063,
         "gold": 0.009,
-        "btc": 0.087,
+        "btc": 0.089,
         "us10y": -0.077
       },
       "usdjpy": {
         "nikkei": 0.071,
         "sp500": -0.063,
         "usdjpy": null,
-        "gold": -0.055,
-        "btc": 0.012,
+        "gold": -0.056,
+        "btc": 0.013,
         "us10y": 0.183
       },
       "gold": {
-        "nikkei": 0.301,
+        "nikkei": 0.3,
         "sp500": 0.009,
-        "usdjpy": -0.055,
+        "usdjpy": -0.056,
         "gold": null,
-        "btc": 0.395,
+        "btc": 0.393,
         "us10y": -0.042
       },
       "btc": {
         "nikkei": 0.362,
-        "sp500": 0.087,
-        "usdjpy": 0.012,
-        "gold": 0.395,
+        "sp500": 0.089,
+        "usdjpy": 0.013,
+        "gold": 0.393,
         "btc": null,
         "us10y": 0.146
       },
