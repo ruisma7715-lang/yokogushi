@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T22:42:32.134Z",
-  "today": "2026-12-09",
+  "generatedAt": "2026-12-10T09:55:50.885Z",
+  "today": "2026-12-10",
   "calendar": [
     {
       "date": "2026-12-10",
@@ -41,9 +41,21 @@
       "date": "2026-12-23",
       "name": "米PCE（個人消費・物価）",
       "why": "FRBが最も重視する物価指標"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "米新規失業保険申請",
+      "why": "毎週出る雇用の速報"
     }
   ],
   "headlines": [
+    {
+      "source": "日本銀行",
+      "title": "企業物価指数（11月）",
+      "url": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "date": "2026-12-09",
+      "tag": "物価"
+    },
     {
       "source": "FRB",
       "title": "Federal Reserve issues FOMC statement",
@@ -78,13 +90,6 @@
       "url": "https://www.census.gov/foreign-trade/index.html",
       "date": "2026-12-08",
       "tag": "貿易"
-    },
-    {
-      "source": "日本銀行",
-      "title": "貸出・預金動向（11月）",
-      "url": "https://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
-      "date": "2026-12-07",
-      "tag": "統計"
     }
   ],
   "failed": [],
