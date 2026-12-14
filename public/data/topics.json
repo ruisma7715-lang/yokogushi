@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T00:45:02.809Z",
-  "today": "2026-12-12",
+  "generatedAt": "2026-12-14T09:39:27.243Z",
+  "today": "2026-12-14",
   "calendar": [
     {
       "date": "2026-12-15",
@@ -40,6 +40,13 @@
   ],
   "headlines": [
     {
+      "source": "日本銀行",
+      "title": "短観（12月）＜概要、要旨＞",
+      "url": "https://www.boj.or.jp/statistics/tk/tankan12a.htm",
+      "date": "2026-12-13",
+      "tag": "景況"
+    },
+    {
       "source": "米BEA",
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
       "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
@@ -68,13 +75,6 @@
       "tag": "金融政策"
     },
     {
-      "source": "日本銀行",
-      "title": "マネーストック（11月）",
-      "url": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
-      "date": "2026-12-08",
-      "tag": "統計"
-    },
-    {
       "source": "米BEA",
       "title": "U.S. International Trade in Goods and Services, October 2026",
       "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
@@ -85,39 +85,39 @@
   "failed": [],
   "market": {
     "us": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "indices": [
         {
           "id": "sp500",
           "name": "S&P 500",
           "note": "大型500社",
-          "value": 7046.57,
-          "changeDay": -2.91,
-          "changeWeek": -4.85
+          "value": 7066.17,
+          "changeDay": 0.28,
+          "changeWeek": -3.16
         },
         {
           "id": "ndx",
           "name": "ナスダック100",
           "note": "大型ハイテク",
-          "value": 25980.12,
-          "changeDay": -3.25,
-          "changeWeek": -5.91
+          "value": 26312.85,
+          "changeDay": 1.28,
+          "changeWeek": -2.17
         },
         {
           "id": "dow",
           "name": "ダウ工業株30種",
           "note": "旧来型の大型",
-          "value": 49148.59,
-          "changeDay": -3.13,
-          "changeWeek": -3.93
+          "value": 48993.88,
+          "changeDay": -0.31,
+          "changeWeek": -3.48
         },
         {
           "id": "comp",
           "name": "ナスダック総合",
           "note": "ハイテク全体",
-          "value": 23334.34,
-          "changeDay": -3.03,
-          "changeWeek": -5.81
+          "value": 23587.96,
+          "changeDay": 1.09,
+          "changeWeek": -2.48
         }
       ],
       "vix": {
@@ -127,8 +127,8 @@
         "avg60": 19.62
       },
       "lines": [
-        "米国の主要指数はそろって下落しました（-3.25%〜-2.91%）。買われた先が偏っていない一日です。",
-        "VIXは前日から +26.53% 動いて 26.23。株式市場が見込む先行きの振れ幅の見積もりが広がりました。"
+        "ナスダック100が +1.28%、ダウ工業株30種が -0.31%。同じ米国株でも方向が分かれた一日です（大型ハイテクと旧来型の大型の違い）。",
+        "12/10時点のVIXは前日から +26.53% 動いて 26.23。株式市場が見込む先行きの振れ幅の見積もりが広がりました。"
       ]
     },
     "jp": {
