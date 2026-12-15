@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T09:39:27.243Z",
-  "today": "2026-12-14",
+  "generatedAt": "2026-12-15T03:58:40.223Z",
+  "today": "2026-12-15",
   "calendar": [
     {
       "date": "2026-12-15",
@@ -41,6 +41,13 @@
   "headlines": [
     {
       "source": "日本銀行",
+      "title": "短観（12月）＜調査全容＞",
+      "url": "https://www.boj.or.jp/statistics/tk/tankan12b.htm",
+      "date": "2026-12-14",
+      "tag": "景況"
+    },
+    {
+      "source": "日本銀行",
       "title": "短観（12月）＜概要、要旨＞",
       "url": "https://www.boj.or.jp/statistics/tk/tankan12a.htm",
       "date": "2026-12-13",
@@ -52,13 +59,6 @@
       "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
       "date": "2026-12-10",
       "tag": "消費"
-    },
-    {
-      "source": "日本銀行",
-      "title": "企業物価指数（11月）",
-      "url": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "date": "2026-12-09",
-      "tag": "物価"
     },
     {
       "source": "FRB",
@@ -121,31 +121,32 @@
         }
       ],
       "vix": {
-        "asOf": "2026-12-10",
-        "value": 26.23,
-        "changeDay": 26.53,
-        "avg60": 19.62
+        "asOf": "2026-12-11",
+        "value": 23.25,
+        "changeDay": -11.36,
+        "avg60": 19.77
       },
       "lines": [
         "ナスダック100が +1.28%、ダウ工業株30種が -0.31%。同じ米国株でも方向が分かれた一日です（大型ハイテクと旧来型の大型の違い）。",
-        "12/10時点のVIXは前日から +26.53% 動いて 26.23。株式市場が見込む先行きの振れ幅の見積もりが広がりました。"
+        "VIXは前日から -11.36% 動いて 23.25。株式市場が見込む先行きの振れ幅の見積もりが縮みました。"
       ]
     },
     "jp": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-14",
       "indices": [
         {
           "id": "nikkei",
           "name": "日経平均",
-          "value": 57564.61,
-          "changeDay": -3.76,
-          "changeWeek": -3.97
+          "value": 58683.56,
+          "changeDay": 1.94,
+          "changeWeek": -1.58
         }
       ],
-      "range52": 36.6,
-      "usdChangeDay": -3.76,
+      "range52": 41.4,
+      "usdChangeDay": 1.52,
       "lines": [
-        "日経平均は -3.76%、この1週間では -3.97%。過去1年の値幅の中では下から 37% の位置です。"
+        "日経平均は +1.94%、この1週間では -1.58%。過去1年の値幅の中では下から 41% の位置です。",
+        "ドル建てでは +1.52%。円安のぶん、海外から見た日本株の上げは円建てほど大きくありません。"
       ]
     },
     "failed": []
