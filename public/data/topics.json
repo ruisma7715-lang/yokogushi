@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:57:10.620Z",
+  "generatedAt": "2026-12-18T14:17:49.698Z",
   "today": "2026-12-18",
   "calendar": [
     {
@@ -31,17 +31,17 @@
   "headlines": [
     {
       "source": "日本銀行",
-      "title": "総裁記者会見ライブ配信（12月18日15時30分予定）",
-      "url": "https://www.boj.or.jp/about/release/sousailive.htm",
+      "title": "総裁記者会見（12月18日）動画の配信開始",
+      "url": "https://www.boj.or.jp/about/release/sousaidouga.htm",
       "date": "2026-12-18",
       "tag": "発言"
     },
     {
       "source": "日本銀行",
-      "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
-      "url": "https://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
+      "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "date": "2026-12-18",
-      "tag": "為替"
+      "tag": "金融政策"
     },
     {
       "source": "米Census",
@@ -122,20 +122,20 @@
       ]
     },
     "jp": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "indices": [
         {
           "id": "nikkei",
           "name": "日経平均",
-          "value": 59765.96,
-          "changeDay": 2.99,
-          "changeWeek": -0.08
+          "value": 60482.35,
+          "changeDay": 1.2,
+          "changeWeek": 5.07
         }
       ],
-      "range52": 46.1,
+      "range52": 49.1,
       "usdChangeDay": 3.51,
       "lines": [
-        "日経平均は +2.99%、この1週間では -0.08%。過去1年の値幅の中では下から 46% の位置です。",
+        "日経平均は +1.20%、この1週間では +5.07%。過去1年の値幅の中では下から 49% の位置です。",
         "ドル建てでは +3.51%。円高のぶん、海外から見た日本株の動きは円建てより大きくなっています。"
       ]
     },
