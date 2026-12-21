@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:39:53.741Z",
+  "generatedAt": "2026-12-21T17:07:00.017Z",
   "today": "2026-12-21",
   "calendar": [
     {
@@ -25,18 +25,25 @@
   ],
   "headlines": [
     {
+      "source": "内閣府",
+      "title": "月例経済報告（12月）",
+      "url": "https://www5.cao.go.jp/keizai3/getsurei/getsurei-index.html",
+      "date": "2026-12-21",
+      "tag": "景況"
+    },
+    {
+      "source": "日本銀行",
+      "title": "【記者会見】植田総裁（12月18日分）",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "date": "2026-12-21",
+      "tag": "発言"
+    },
+    {
       "source": "日本銀行",
       "title": "総裁記者会見（12月18日）動画の配信開始",
       "url": "https://www.boj.or.jp/about/release/sousaidouga.htm",
       "date": "2026-12-18",
       "tag": "発言"
-    },
-    {
-      "source": "日本銀行",
-      "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
-      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
-      "date": "2026-12-18",
-      "tag": "金融政策"
     },
     {
       "source": "米Census",
@@ -51,79 +58,72 @@
       "url": "https://www.census.gov/retail/index.html",
       "date": "2026-12-16",
       "tag": "消費"
-    },
-    {
-      "source": "内閣府",
-      "title": "機械受注統計調査報告（令和8年10月実績）",
-      "url": "https://www.esri.cao.go.jp/jp/stat/juchu/juchu.html",
-      "date": "2026-12-15",
-      "tag": "設備投資"
     }
   ],
   "failed": [],
   "market": {
     "us": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "indices": [
         {
           "id": "sp500",
           "name": "S&P 500",
           "note": "大型500社",
-          "value": 7196.6,
-          "changeDay": 3.19,
-          "changeWeek": 2.13
+          "value": 7301.33,
+          "changeDay": 1.46,
+          "changeWeek": 3.33
         },
         {
           "id": "ndx",
           "name": "ナスダック100",
           "note": "大型ハイテク",
-          "value": 27406.29,
-          "changeDay": 4.39,
-          "changeWeek": 5.49
+          "value": 27826.76,
+          "changeDay": 1.53,
+          "changeWeek": 5.75
         },
         {
           "id": "dow",
           "name": "ダウ工業株30種",
           "note": "旧来型の大型",
-          "value": 48973.79,
-          "changeDay": 2.21,
-          "changeWeek": -0.36
+          "value": 49574.63,
+          "changeDay": 1.23,
+          "changeWeek": 1.19
         },
         {
           "id": "comp",
           "name": "ナスダック総合",
           "note": "ハイテク全体",
-          "value": 24420.18,
-          "changeDay": 4.14,
-          "changeWeek": 4.65
+          "value": 24888.18,
+          "changeDay": 1.92,
+          "changeWeek": 5.51
         }
       ],
       "vix": {
-        "asOf": "2026-12-17",
-        "value": 20.38,
-        "changeDay": -14.26,
-        "avg60": 20.34
+        "asOf": "2026-12-18",
+        "value": 17.39,
+        "changeDay": -14.67,
+        "avg60": 20.38
       },
       "lines": [
-        "米国株は全体が上昇しましたが、ナスダック100の +4.39% に対しダウ工業株30種は +2.21%。値動きの幅が 2.18 ポイント開いています。",
-        "VIXは前日から -14.26% 動いて 20.38。株式市場が見込む先行きの振れ幅の見積もりが縮みました。"
+        "米国株は全体が上昇しましたが、ナスダック総合の +1.92% に対しダウ工業株30種は +1.23%。値動きの幅が 0.69 ポイント開いています。",
+        "VIXは前日から -14.67% 動いて 17.39。株式市場が見込む先行きの振れ幅の見積もりが縮みました。"
       ]
     },
     "jp": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "indices": [
         {
           "id": "nikkei",
           "name": "日経平均",
-          "value": 60482.35,
-          "changeDay": 1.2,
-          "changeWeek": 5.07
+          "value": 61438.76,
+          "changeDay": 1.58,
+          "changeWeek": 4.7
         }
       ],
-      "range52": 49.1,
-      "usdChangeDay": 1,
+      "range52": 53.2,
+      "usdChangeDay": 1.51,
       "lines": [
-        "日経平均は +1.20%、この1週間では +5.07%。過去1年の値幅の中では下から 49% の位置です。"
+        "日経平均は +1.58%、この1週間では +4.70%。過去1年の値幅の中では下から 53% の位置です。"
       ]
     },
     "failed": []
