@@ -1,12 +1,7 @@
 {
-  "generatedAt": "2026-12-18T14:17:49.698Z",
-  "today": "2026-12-18",
+  "generatedAt": "2026-12-21T00:39:53.741Z",
+  "today": "2026-12-21",
   "calendar": [
-    {
-      "date": "2026-12-17",
-      "name": "米新規失業保険申請",
-      "why": "毎週出る雇用の速報"
-    },
     {
       "date": "2026-12-23",
       "name": "米GDP",
@@ -63,62 +58,55 @@
       "url": "https://www.esri.cao.go.jp/jp/stat/juchu/juchu.html",
       "date": "2026-12-15",
       "tag": "設備投資"
-    },
-    {
-      "source": "米BEA",
-      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
-      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
-      "date": "2026-12-10",
-      "tag": "消費"
     }
   ],
   "failed": [],
   "market": {
     "us": {
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "indices": [
         {
           "id": "sp500",
           "name": "S&P 500",
           "note": "大型500社",
-          "value": 6974.08,
-          "changeDay": 1.17,
-          "changeWeek": -3.91
+          "value": 7196.6,
+          "changeDay": 3.19,
+          "changeWeek": 2.13
         },
         {
           "id": "ndx",
           "name": "ナスダック100",
           "note": "大型ハイテク",
-          "value": 26252.68,
-          "changeDay": 2.04,
-          "changeWeek": -2.23
+          "value": 27406.29,
+          "changeDay": 4.39,
+          "changeWeek": 5.49
         },
         {
           "id": "dow",
           "name": "ダウ工業株30種",
           "note": "旧来型の大型",
-          "value": 47916.42,
-          "changeDay": 0.43,
-          "changeWeek": -5.56
+          "value": 48973.79,
+          "changeDay": 2.21,
+          "changeWeek": -0.36
         },
         {
           "id": "comp",
           "name": "ナスダック総合",
           "note": "ハイテク全体",
-          "value": 23448.5,
-          "changeDay": 1.48,
-          "changeWeek": -2.56
+          "value": 24420.18,
+          "changeDay": 4.14,
+          "changeWeek": 4.65
         }
       ],
       "vix": {
-        "asOf": "2026-12-16",
-        "value": 23.77,
-        "changeDay": -6.42,
-        "avg60": 20.26
+        "asOf": "2026-12-17",
+        "value": 20.38,
+        "changeDay": -14.26,
+        "avg60": 20.34
       },
       "lines": [
-        "米国株は全体が上昇しましたが、ナスダック100の +2.04% に対しダウ工業株30種は +0.43%。値動きの幅が 1.61 ポイント開いています。",
-        "VIXは 23.77。60日平均の 20.26 を上回っており、株式市場が見込む先行きの振れ幅は平常より大きめです。"
+        "米国株は全体が上昇しましたが、ナスダック100の +4.39% に対しダウ工業株30種は +2.21%。値動きの幅が 2.18 ポイント開いています。",
+        "VIXは前日から -14.26% 動いて 20.38。株式市場が見込む先行きの振れ幅の見積もりが縮みました。"
       ]
     },
     "jp": {
@@ -133,10 +121,9 @@
         }
       ],
       "range52": 49.1,
-      "usdChangeDay": 3.51,
+      "usdChangeDay": 1,
       "lines": [
-        "日経平均は +1.20%、この1週間では +5.07%。過去1年の値幅の中では下から 49% の位置です。",
-        "ドル建てでは +3.51%。円高のぶん、海外から見た日本株の動きは円建てより大きくなっています。"
+        "日経平均は +1.20%、この1週間では +5.07%。過去1年の値幅の中では下から 49% の位置です。"
       ]
     },
     "failed": []
