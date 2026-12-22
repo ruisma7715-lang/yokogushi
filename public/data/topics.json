@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:50:17.937Z",
+  "generatedAt": "2026-12-22T15:14:50.574Z",
   "today": "2026-12-22",
   "calendar": [
     {
@@ -26,6 +26,20 @@
   "headlines": [
     {
       "source": "内閣府",
+      "title": "2025年度（令和7年度）国民経済計算年次推計（フロー編）",
+      "url": "https://www.esri.cao.go.jp/jp/sna/kakuhou/kakuhou_top.html",
+      "date": "2026-12-22",
+      "tag": "GDP"
+    },
+    {
+      "source": "日本銀行",
+      "title": "消費者物価のコア指標",
+      "url": "https://www.boj.or.jp/research/research_data/cpi/index.htm",
+      "date": "2026-12-22",
+      "tag": "物価"
+    },
+    {
+      "source": "内閣府",
       "title": "月例経済報告（12月）",
       "url": "https://www5.cao.go.jp/keizai3/getsurei/getsurei-index.html",
       "date": "2026-12-21",
@@ -36,13 +50,6 @@
       "title": "【記者会見】植田総裁（12月18日分）",
       "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
       "date": "2026-12-21",
-      "tag": "発言"
-    },
-    {
-      "source": "日本銀行",
-      "title": "総裁記者会見（12月18日）動画の配信開始",
-      "url": "https://www.boj.or.jp/about/release/sousaidouga.htm",
-      "date": "2026-12-18",
       "tag": "発言"
     },
     {
@@ -99,31 +106,32 @@
         }
       ],
       "vix": {
-        "asOf": "2026-12-18",
-        "value": 17.39,
-        "changeDay": -14.67,
-        "avg60": 20.38
+        "asOf": "2026-12-21",
+        "value": 17,
+        "changeDay": -2.24,
+        "avg60": 20.39
       },
       "lines": [
         "米国株は全体が上昇しましたが、ナスダック総合の +1.92% に対しダウ工業株30種は +1.23%。値動きの幅が 0.69 ポイント開いています。",
-        "VIXは前日から -14.67% 動いて 17.39。株式市場が見込む先行きの振れ幅の見積もりが縮みました。"
+        "12/21時点のVIXは 17.00。60日平均の 20.39 を下回っており、株式市場が見込む先行きの振れ幅は平常より小さめです。"
       ]
     },
     "jp": {
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "indices": [
         {
           "id": "nikkei",
           "name": "日経平均",
-          "value": 61438.76,
-          "changeDay": 1.58,
-          "changeWeek": 4.7
+          "value": 61013.6,
+          "changeDay": -0.69,
+          "changeWeek": 4.84
         }
       ],
-      "range52": 53.2,
+      "range52": 51.4,
       "usdChangeDay": 1.51,
       "lines": [
-        "日経平均は +1.58%、この1週間では +4.70%。過去1年の値幅の中では下から 53% の位置です。"
+        "日経平均は -0.69%、この1週間では +4.84%。過去1年の値幅の中では下から 51% の位置です。",
+        "ドル建てでは +1.51%。円高のぶん、海外から見た日本株の動きは円建てより大きくなっています。"
       ]
     },
     "failed": []
