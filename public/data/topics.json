@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T15:14:50.574Z",
-  "today": "2026-12-22",
+  "generatedAt": "2026-12-23T01:40:51.711Z",
+  "today": "2026-12-23",
   "calendar": [
     {
       "date": "2026-12-23",
@@ -25,6 +25,13 @@
   ],
   "headlines": [
     {
+      "source": "日本銀行",
+      "title": "金融政策決定会合議事要旨（10月29、30日開催分）",
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "date": "2026-12-22",
+      "tag": "金融政策"
+    },
+    {
       "source": "内閣府",
       "title": "2025年度（令和7年度）国民経済計算年次推計（フロー編）",
       "url": "https://www.esri.cao.go.jp/jp/sna/kakuhou/kakuhou_top.html",
@@ -46,13 +53,6 @@
       "tag": "景況"
     },
     {
-      "source": "日本銀行",
-      "title": "【記者会見】植田総裁（12月18日分）",
-      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
-      "date": "2026-12-21",
-      "tag": "発言"
-    },
-    {
       "source": "米Census",
       "title": "New Residential Construction",
       "url": "https://www.census.gov/construction/nrc/index.html",
@@ -70,39 +70,39 @@
   "failed": [],
   "market": {
     "us": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "indices": [
         {
           "id": "sp500",
           "name": "S&P 500",
           "note": "大型500社",
-          "value": 7301.33,
-          "changeDay": 1.46,
-          "changeWeek": 3.33
+          "value": 7349.16,
+          "changeDay": 0.66,
+          "changeWeek": 5.22
         },
         {
           "id": "ndx",
           "name": "ナスダック100",
           "note": "大型ハイテク",
-          "value": 27826.76,
-          "changeDay": 1.53,
-          "changeWeek": 5.75
+          "value": 27897.92,
+          "changeDay": 0.26,
+          "changeWeek": 7.5
         },
         {
           "id": "dow",
           "name": "ダウ工業株30種",
           "note": "旧来型の大型",
-          "value": 49574.63,
-          "changeDay": 1.23,
-          "changeWeek": 1.19
+          "value": 49799.83,
+          "changeDay": 0.45,
+          "changeWeek": 2.68
         },
         {
           "id": "comp",
           "name": "ナスダック総合",
           "note": "ハイテク全体",
-          "value": 24888.18,
-          "changeDay": 1.92,
-          "changeWeek": 5.51
+          "value": 25017.28,
+          "changeDay": 0.52,
+          "changeWeek": 7.33
         }
       ],
       "vix": {
@@ -112,8 +112,8 @@
         "avg60": 20.39
       },
       "lines": [
-        "米国株は全体が上昇しましたが、ナスダック総合の +1.92% に対しダウ工業株30種は +1.23%。値動きの幅が 0.69 ポイント開いています。",
-        "12/21時点のVIXは 17.00。60日平均の 20.39 を下回っており、株式市場が見込む先行きの振れ幅は平常より小さめです。"
+        "米国の主要指数はそろって上昇しました（+0.26%〜+0.66%）。買われた先が偏っていない一日です。",
+        "VIXは 17.00。60日平均の 20.39 を下回っており、株式市場が見込む先行きの振れ幅は平常より小さめです。"
       ]
     },
     "jp": {
@@ -128,10 +128,9 @@
         }
       ],
       "range52": 51.4,
-      "usdChangeDay": 1.51,
+      "usdChangeDay": -0.73,
       "lines": [
-        "日経平均は -0.69%、この1週間では +4.84%。過去1年の値幅の中では下から 51% の位置です。",
-        "ドル建てでは +1.51%。円高のぶん、海外から見た日本株の動きは円建てより大きくなっています。"
+        "日経平均は -0.69%、この1週間では +4.84%。過去1年の値幅の中では下から 51% の位置です。"
       ]
     },
     "failed": []
