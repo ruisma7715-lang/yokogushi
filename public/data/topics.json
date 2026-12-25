@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:42:03.392Z",
+  "generatedAt": "2026-12-25T15:03:55.391Z",
   "today": "2026-12-25",
   "calendar": [
     {
@@ -15,18 +15,25 @@
   ],
   "headlines": [
     {
+      "source": "日本銀行",
+      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "date": "2026-12-25",
+      "tag": "オペ"
+    },
+    {
+      "source": "日本銀行",
+      "title": "（論文）企業物価指数・2025年基準改定の最終案",
+      "url": "https://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
+      "date": "2026-12-25",
+      "tag": "物価"
+    },
+    {
       "source": "内閣府",
       "title": "景気動向指数（令和8年10月分速報からの改訂状況）",
       "url": "https://www.esri.cao.go.jp/jp/stat/di/di.html",
       "date": "2026-12-24",
       "tag": "景況"
-    },
-    {
-      "source": "日本銀行",
-      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
-      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
-      "date": "2026-12-24",
-      "tag": "発言"
     },
     {
       "source": "米BEA",
@@ -41,13 +48,6 @@
       "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
       "date": "2026-12-23",
       "tag": "GDP"
-    },
-    {
-      "source": "日本銀行",
-      "title": "金融政策決定会合議事要旨（10月29、30日開催分）",
-      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-      "date": "2026-12-22",
-      "tag": "金融政策"
     },
     {
       "source": "内閣府",
@@ -107,20 +107,21 @@
       ]
     },
     "jp": {
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "indices": [
         {
           "id": "nikkei",
           "name": "日経平均",
-          "value": 60615.39,
-          "changeDay": 0.7,
-          "changeWeek": 1.42
+          "value": 60245.04,
+          "changeDay": -0.61,
+          "changeWeek": -0.39
         }
       ],
-      "range52": 49.7,
+      "range52": 48.1,
       "usdChangeDay": 0.58,
       "lines": [
-        "日経平均は +0.70%、この1週間では +1.42%。過去1年の値幅の中では下から 50% の位置です。"
+        "日経平均は -0.61%、この1週間では -0.39%。過去1年の値幅の中では下から 48% の位置です。",
+        "ドル建てでは +0.58%。円高のぶん、海外から見た日本株の動きは円建てより大きくなっています。"
       ]
     },
     "failed": []
