@@ -1,12 +1,7 @@
 {
-  "generatedAt": "2026-12-25T15:03:55.391Z",
-  "today": "2026-12-25",
+  "generatedAt": "2026-12-28T01:34:53.771Z",
+  "today": "2026-12-28",
   "calendar": [
-    {
-      "date": "2026-12-24",
-      "name": "米新規失業保険申請",
-      "why": "毎週出る雇用の速報"
-    },
     {
       "date": "2026-12-31",
       "name": "米新規失業保険申請",
@@ -16,17 +11,17 @@
   "headlines": [
     {
       "source": "日本銀行",
+      "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "date": "2026-12-27",
+      "tag": "金融政策"
+    },
+    {
+      "source": "日本銀行",
       "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
       "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "date": "2026-12-25",
       "tag": "オペ"
-    },
-    {
-      "source": "日本銀行",
-      "title": "（論文）企業物価指数・2025年基準改定の最終案",
-      "url": "https://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
-      "date": "2026-12-25",
-      "tag": "物価"
     },
     {
       "source": "内閣府",

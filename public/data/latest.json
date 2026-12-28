@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-28",
   "alignedAsOf": "2026-12-22",
   "assets": [
     {
@@ -43,24 +43,24 @@
       "name": "金",
       "cls": "COMMODITY",
       "unit": "USD",
-      "asOf": "2026-12-25",
-      "value": 3612.52,
-      "changeDay": 0.51,
-      "changeWeek": -0.59,
-      "changeMonth": -2.71,
-      "vol": 20.52
+      "asOf": "2026-12-28",
+      "value": 3597.02,
+      "changeDay": -0.47,
+      "changeWeek": 0.25,
+      "changeMonth": -4.86,
+      "vol": 20.03
     },
     {
       "id": "btc",
       "name": "ビットコイン",
       "cls": "CRYPTO",
       "unit": "USD",
-      "asOf": "2026-12-25",
-      "value": 49394.04,
-      "changeDay": 5.08,
-      "changeWeek": 5,
-      "changeMonth": -6.6,
-      "vol": 48.85
+      "asOf": "2026-12-28",
+      "value": 48976.28,
+      "changeDay": -0.66,
+      "changeWeek": 1.99,
+      "changeMonth": 5.54,
+      "vol": 48.79
     },
     {
       "id": "us10y",
@@ -77,56 +77,56 @@
   ],
   "units": {
     "usd_jpy": 161.95,
-    "btc_jpy": 7999365,
-    "gold_jpy_per_g": 18810,
+    "btc_jpy": 7931709,
+    "gold_jpy_per_g": 18729,
     "coins": {
       "btc": {
         "ticker": "BTC",
         "name": "ビットコイン",
         "step": "0.00001",
-        "jpy": 7996096
+        "jpy": 7931183
       },
       "eth": {
         "ticker": "ETH",
         "name": "イーサリアム",
         "step": "0.0001",
-        "jpy": 254553
+        "jpy": 254266
       },
       "xrp": {
         "ticker": "XRP",
         "name": "リップル",
         "step": "1",
-        "jpy": 132
+        "jpy": 127
       },
       "sol": {
         "ticker": "SOL",
         "name": "ソラナ",
         "step": "0.01",
-        "jpy": 9882
+        "jpy": 9646
       },
       "doge": {
         "ticker": "DOGE",
         "name": "ドージコイン",
         "step": "1",
-        "jpy": 8.1
+        "jpy": 7.77
       },
       "ada": {
         "ticker": "ADA",
         "name": "カルダノ",
         "step": "1",
-        "jpy": 21
+        "jpy": 20.06
       },
       "bnb": {
         "ticker": "BNB",
         "name": "BNB",
         "step": "0.01",
-        "jpy": 75322
+        "jpy": 74981
       },
       "ltc": {
         "ticker": "LTC",
         "name": "ライトコイン",
         "step": "0.01",
-        "jpy": 6839
+        "jpy": 6749
       }
     }
   },
