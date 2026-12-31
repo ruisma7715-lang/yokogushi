@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-30",
-  "alignedAsOf": "2026-12-28",
+  "asOf": "2026-12-31",
+  "alignedAsOf": "2026-12-29",
   "assets": [
     {
       "id": "nikkei",
@@ -19,12 +19,12 @@
       "name": "S&P 500",
       "cls": "US EQUITY",
       "unit": "pt",
-      "asOf": "2026-12-29",
-      "value": 7393.4,
-      "changeDay": -0.34,
-      "changeWeek": 0.6,
-      "changeMonth": 1.31,
-      "vol": 19.12
+      "asOf": "2026-12-30",
+      "value": 7331.44,
+      "changeDay": -0.84,
+      "changeWeek": 0.18,
+      "changeMonth": -0.18,
+      "vol": 19.15
     },
     {
       "id": "usdjpy",
@@ -43,90 +43,90 @@
       "name": "金",
       "cls": "COMMODITY",
       "unit": "USD",
-      "asOf": "2026-12-30",
-      "value": 3531.15,
-      "changeDay": -1.41,
-      "changeWeek": -2.22,
-      "changeMonth": -5.37,
-      "vol": 19.99
+      "asOf": "2026-12-31",
+      "value": 3520.07,
+      "changeDay": -0.08,
+      "changeWeek": -2.55,
+      "changeMonth": -7.34,
+      "vol": 19.98
     },
     {
       "id": "btc",
       "name": "ビットコイン",
       "cls": "CRYPTO",
       "unit": "USD",
-      "asOf": "2026-12-30",
-      "value": 48878.21,
-      "changeDay": -0.23,
-      "changeWeek": -0.66,
-      "changeMonth": 3.34,
-      "vol": 48.78
+      "asOf": "2026-12-31",
+      "value": 50903.92,
+      "changeDay": 5.96,
+      "changeWeek": 2.09,
+      "changeMonth": 0.95,
+      "vol": 49.91
     },
     {
       "id": "us10y",
       "name": "米10年債利回り",
       "cls": "RATES",
       "unit": "%",
-      "asOf": "2026-12-28",
-      "value": 5.04,
-      "changeDay": 0,
-      "changeWeek": 1.2,
-      "changeMonth": 3.92,
-      "vol": 17.12
+      "asOf": "2026-12-29",
+      "value": 5.07,
+      "changeDay": 0.6,
+      "changeWeek": 1,
+      "changeMonth": 2.63,
+      "vol": 17.13
     }
   ],
   "units": {
     "usd_jpy": 162.53,
-    "btc_jpy": 7944175,
-    "gold_jpy_per_g": 18452,
+    "btc_jpy": 8273413,
+    "gold_jpy_per_g": 18394,
     "coins": {
       "btc": {
         "ticker": "BTC",
         "name": "ビットコイン",
         "step": "0.00001",
-        "jpy": 7933943
+        "jpy": 8261591
       },
       "eth": {
         "ticker": "ETH",
         "name": "イーサリアム",
         "step": "0.0001",
-        "jpy": 256816
+        "jpy": 266172
       },
       "xrp": {
         "ticker": "XRP",
         "name": "リップル",
         "step": "1",
-        "jpy": 122
+        "jpy": 124
       },
       "sol": {
         "ticker": "SOL",
         "name": "ソラナ",
         "step": "0.01",
-        "jpy": 9754
+        "jpy": 9901
       },
       "doge": {
         "ticker": "DOGE",
         "name": "ドージコイン",
         "step": "1",
-        "jpy": 7.57
+        "jpy": 7.74
       },
       "ada": {
         "ticker": "ADA",
         "name": "カルダノ",
         "step": "1",
-        "jpy": 20.34
+        "jpy": 20.98
       },
       "bnb": {
         "ticker": "BNB",
         "name": "BNB",
         "step": "0.01",
-        "jpy": 74773
+        "jpy": 76279
       },
       "ltc": {
         "ticker": "LTC",
         "name": "ライトコイン",
         "step": "0.01",
-        "jpy": 6484
+        "jpy": 6664
       }
     }
   },

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T15:31:03.812Z",
-  "today": "2026-12-30",
+  "generatedAt": "2026-12-31T01:53:33.196Z",
+  "today": "2026-12-31",
   "calendar": [
     {
       "date": "2026-12-31",
@@ -11,9 +11,21 @@
       "date": "2027-01-07",
       "name": "米新規失業保険申請",
       "why": "毎週出る雇用の速報"
+    },
+    {
+      "date": "2027-01-14",
+      "name": "米新規失業保険申請",
+      "why": "毎週出る雇用の速報"
     }
   ],
   "headlines": [
+    {
+      "source": "FRB",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "date": "2026-12-30",
+      "tag": "議事要旨"
+    },
     {
       "source": "日本銀行",
       "title": "貸出約定平均金利（11月）",
@@ -48,13 +60,6 @@
       "url": "https://www.esri.cao.go.jp/jp/stat/di/di.html",
       "date": "2026-12-24",
       "tag": "景況"
-    },
-    {
-      "source": "米BEA",
-      "title": "Personal Income and Outlays, November 2026",
-      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "date": "2026-12-23",
-      "tag": "消費"
     }
   ],
   "failed": [],
