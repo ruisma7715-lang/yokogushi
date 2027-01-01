@@ -44,10 +44,10 @@
       "cls": "COMMODITY",
       "unit": "USD",
       "asOf": "2027-01-01",
-      "value": 3552.83,
-      "changeDay": 1.27,
-      "changeWeek": -1.69,
-      "changeMonth": -2.66,
+      "value": 3552.38,
+      "changeDay": 1.26,
+      "changeWeek": -1.7,
+      "changeMonth": -2.67,
       "vol": 20.09
     },
     {
@@ -56,11 +56,11 @@
       "cls": "CRYPTO",
       "unit": "USD",
       "asOf": "2027-01-01",
-      "value": 49126.44,
-      "changeDay": -1.67,
-      "changeWeek": -0.36,
-      "changeMonth": 4.75,
-      "vol": 49.34
+      "value": 49012.63,
+      "changeDay": -1.9,
+      "changeWeek": -0.59,
+      "changeMonth": 4.51,
+      "vol": 49.35
     },
     {
       "id": "us10y",
@@ -77,56 +77,56 @@
   ],
   "units": {
     "usd_jpy": 162.6,
-    "btc_jpy": 7987959,
-    "gold_jpy_per_g": 18573,
+    "btc_jpy": 7969454,
+    "gold_jpy_per_g": 18571,
     "coins": {
       "btc": {
         "ticker": "BTC",
         "name": "ビットコイン",
         "step": "0.00001",
-        "jpy": 8001793
+        "jpy": 7983946
       },
       "eth": {
         "ticker": "ETH",
         "name": "イーサリアム",
         "step": "0.0001",
-        "jpy": 258291
+        "jpy": 262717
       },
       "xrp": {
         "ticker": "XRP",
         "name": "リップル",
         "step": "1",
-        "jpy": 120
+        "jpy": 122
       },
       "sol": {
         "ticker": "SOL",
         "name": "ソラナ",
         "step": "0.01",
-        "jpy": 9694
+        "jpy": 9846
       },
       "doge": {
         "ticker": "DOGE",
         "name": "ドージコイン",
         "step": "1",
-        "jpy": 7.48
+        "jpy": 7.52
       },
       "ada": {
         "ticker": "ADA",
         "name": "カルダノ",
         "step": "1",
-        "jpy": 20.09
+        "jpy": 21.05
       },
       "bnb": {
         "ticker": "BNB",
         "name": "BNB",
         "step": "0.01",
-        "jpy": 75227
+        "jpy": 75341
       },
       "ltc": {
         "ticker": "LTC",
         "name": "ライトコイン",
         "step": "0.01",
-        "jpy": 6474
+        "jpy": 6492
       }
     }
   },
